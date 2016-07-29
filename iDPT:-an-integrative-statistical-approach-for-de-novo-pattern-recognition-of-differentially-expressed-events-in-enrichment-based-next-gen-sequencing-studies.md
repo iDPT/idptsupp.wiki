@@ -1,21 +1,26 @@
 # Co-authors
-**Angela H. Ting** 
+**Angela H. Ting**  
 Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation
 
 **Hu Bo**
-Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation, 
+
+Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
 **Li Zhang**
-Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation, 
+
+Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
 **Jie Na**
-Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation, 
+
+Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
 **Byron H. Lee**
-Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation, 
+
+Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation 
 
 **Yaomin Xu (Corresponding author)**, 
-Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation, 
+
+Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 Department of Biostatistics, Vanderbilt University School of Medicine
 Department of Biomedical Informatics, Vanderbilt Univeristy School of Medicine
 # Online Methods
