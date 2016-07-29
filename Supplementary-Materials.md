@@ -1,5 +1,4 @@
 # iDPT: an integrative statistical approach for de novo pattern recognition of differentially expressed events in enrichment based next‐gen sequencing studies
-# Co-authors
 **Angela H. Ting**  
 Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation
 
