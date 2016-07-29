@@ -2,27 +2,23 @@
 **Angela H. Ting**  
 Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation
 
-**Hu Bo**
-
+**Hu Bo**  
 Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
-**Li Zhang**
-
+**Li Zhang**  
 Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
-**Jie Na**
-
+**Jie Na**  
 Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
 
-**Byron H. Lee**
-
+**Byron H. Lee**  
 Genomic Medicine Institute, Lerner Research Institute, Cleveland Clinic Foundation 
 
-**Yaomin Xu (Corresponding author)**, 
-
-Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation 
-Department of Biostatistics, Vanderbilt University School of Medicine
-Department of Biomedical Informatics, Vanderbilt Univeristy School of Medicine
+**Yaomin Xu (Corresponding author)**   
+Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic Foundation   
+Department of Biostatistics, Vanderbilt University School of Medicine  
+Department of Biomedical Informatics, Vanderbilt Univeristy School of Medicine  
+Center for Quantitative Sciences, Vanderbilt Univeristy School of Medicine
 # Online Methods
 [Online Methods](https://github.com/iDPT/idptsupp/blob/master/online_methods.docx)
 
